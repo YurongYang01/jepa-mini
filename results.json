@@ -1,0 +1,20 @@
+{
+  "seed": 7,
+  "steps": 800,
+  "n_train": 1024,
+  "n_val": 512,
+  "initial": {
+    "mse": 0.30677967117783295,
+    "position_mean_mse": 0.29980761843876214,
+    "target_feature_std": 0.5383897869628601,
+    "context_feature_std": 0.5339422053854826,
+    "target_effective_rank": 4.0012622487919085
+  },
+  "final": {
+    "mse": 0.016358632366432438,
+    "position_mean_mse": 0.4510084705449495,
+    "target_feature_std": 0.6786133552260968,
+    "context_feature_std": 0.6757171643128652,
+    "target_effective_rank": 3.6177766520558166
+  }
+}
